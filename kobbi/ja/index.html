@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="apple-itunes-app" content="app-id=6846981104">
 <title>Kobbi コビー · サプリのリマインダーと記録</title>
-<meta name="description" content="サプリごとに通知を設定し、飲み始めた日と残りの数を確認できます。アカウント登録なしでiPhoneとiPadで使えます。">
+<meta name="description" content="サプリをまとめて記録し、実際に飲んだ時刻を残せます。通知の延期や予定の一時停止、月間達成率の確認も。iPhoneとiPadでアカウント登録なしで使えます。">
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../icon.png">
 <link rel="alternate" hreflang="en" href="../">
@@ -15,11 +15,65 @@
 </head>
 <body>
 <header><a class="brand" href="../ja/"><img src="../icon.png" alt="">Kobbi</a><nav><a href="../ja/" aria-current="page">アプリ紹介</a> <a href="../ja/support/">サポート</a> <a href="../ja/privacy/">プライバシーポリシー</a></nav><div class="langs"><a href="../">English</a> <a href="../ko/">한국어</a> <a href="../ja/" aria-current="page">日本語</a></div></header>
-<main><div class="hero"><div><span class="tag">iPhone・iPadで無料で始められます</span><h1>いつから飲んでいたかな？</h1><p>サプリごとに通知を設定して、飲んだらチェック。飲み始めた日も残りの数もコビーと一緒に振り返れます。記録はお使いの端末に保存されます。</p>
-<a class="download" href="https://apps.apple.com/app/id6846981104">App Storeでダウンロード<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-</div><img src="../crew.png" alt=""></div><div class="features"><section><span class="num">1</span><h2>サプリごとにお知らせ</h2><p>曜日と時刻を選びます。ロック画面で飲んだことを記録したり、今日の画面で次の予定を確認したりできます。</p></section>
-<section><span class="num">2</span><h2>続けた日がわかる</h2><p>飲み始めた日、飲んだ日やスキップした日を振り返れます。購入履歴はレポートにまとまっています。</p></section>
-<section><span class="num">3</span><h2>ホーム画面にコビーを</h2><p>ウィジェットを追加すれば、アプリを開かずに予定を確認できます。記録を重ねるとコビーの姿も変わります。</p></section></div><section class="pro"><h2>Kobbi Pro</h2><p>月額または年額のサブスクリプションでレポートのバナー広告が消え、詳細分析、買い足しカレンダー、家族別の記録、追加の着せ替えを利用できます。お住まいの地域の価格は購入前に確認できます。</p></section></main>
+<main>
+  <div class="hero">
+    <div>
+      <span class="tag">Kobbi 1.1 · iPhone・iPadで無料で始められます</span>
+      <h1>朝のサプリ、<span>何時に飲んだかな？</span></h1>
+      <p>一緒に飲んだサプリはまとめて記録。後から実際に飲んだ時刻に変更できます。アカウント登録は不要で、記録はお使いの端末に保存されます。</p>
+      <a class="download" href="https://apps.apple.com/app/id6846981104">App Storeでダウンロード<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a class="guide-link" href="../ja/support/#v11">新機能の使い方 <span aria-hidden="true">→</span></a>
+    </div>
+    <img src="../crew.png" width="1050" height="435" alt="">
+  </div>
+  <div class="features">
+    <section>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M15 18H4l1.8-3.1V10a6.2 6.2 0 0 1 8.7-5.7M10 21a2 2 0 0 0 3 0M12 2v1.7"/><circle cx="17" cy="12" r="5.3"/><path d="M17 9v3l2 1"/></svg>
+      <h2>忙しいときは後で通知</h2>
+      <p>10分後、30分後、1時間後から選べます。しばらくお休みするときは、記録や在庫を残したまま予定を一時停止できます。</p>
+    </section>
+    <section>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 8q0-2 2-2h2l2-3h6l2 3h2q2 0 2 2v10q0 2-2 2H5q-2 0-2-2Z"/><circle cx="12" cy="13" r="4"/></svg>
+      <h2>写真とメモを残す</h2>
+      <p>似たボトルは製品の写真で見分けられます。飲んだことを記録したら、そのときの体調や気づいたことをメモできます。</p>
+    </section>
+    <section>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M9 15l2 2 4-4"/></svg>
+      <h2>ひと月を振り返る</h2>
+      <p>飲み始めた日や残りの数を確認できます。履歴のカレンダーには、月間達成率と予定どおりにすべて飲めた日数が表示されます。</p>
+    </section>
+  </div>
+  <section class="pro">
+    <div>
+      <span class="tag">Kobbi Pro</span>
+      <h2>ひと月の記録を1枚の画像に</h2>
+      <p>記録漏れが多い時間帯を確認し、サプリごとに直近2週間とその前の2週間を比較できます。月間カレンダーと集計は画像で保存・共有できます。名前、写真、体調、メモ、支出は画像に含まれません。</p>
+      <p>月額または年額のサブスクリプションでレポートのバナー広告が消え、買い足しカレンダー、家族別の記録、追加の着せ替えも利用できます。価格は購入前に確認できます。</p>
+      <a class="guide-link" href="../ja/support/#monthly">月間レポートの保存方法 <span aria-hidden="true">→</span></a>
+    </div>
+    <figure>
+      <div class="report">
+        <div class="report-title"><strong>Kobbi</strong>2026年6月</div>
+        <div class="report-summary">
+          <div>月間達成率<strong>90%</strong>摂取 54/60回 · 全て完了 26日</div>
+          <img src="../kobbi.png" alt="" loading="lazy">
+        </div>
+        <div class="report-body">
+          <div class="days" aria-hidden="true">
+            <b>月</b><b>火</b><b>水</b><b>木</b><b>金</b><b>土</b><b>日</b>
+            <span>1</span><span>2</span><span>3</span><span>4</span><span class="partial">5</span><span>6</span><span>7</span>
+            <span>8</span><span>9</span><span>10</span><span>11</span><span class="missed">12</span><span>13</span><span>14</span>
+            <span>15</span><span>16</span><span>17</span><span>18</span><span class="partial">19</span><span>20</span><span>21</span>
+            <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span class="missed">27</span><span>28</span>
+            <span>29</span><span>30</span>
+          </div>
+          摂取 54 · スキップ 0 · 未記録 6
+        </div>
+      </div>
+      <figcaption>月間レポートの例</figcaption>
+    </figure>
+  </section>
+</main>
 <footer><span>© 2026 Kobbi</span><nav><a href="../ja/" aria-current="page">アプリ紹介</a> <a href="../ja/support/">サポート</a> <a href="../ja/privacy/">プライバシーポリシー</a></nav></footer>
 </body>
 </html>
